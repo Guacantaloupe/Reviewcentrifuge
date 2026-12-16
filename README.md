@@ -15,6 +15,13 @@ recovery.
 Core engine: ~53k lines of C++17 (84 translation units); with tests, suite,
 specs and tools the tree is ~109k lines.
 
+
+## Repository screenshot
+
+![centrifuge GitHub repository](https://opengraph.githubassets.com/1/Guacantaloupe/centrifuge)
+
+[View centrifuge on GitHub](https://github.com/Guacantaloupe/centrifuge)
+
 ## Status
 
 | Layer            | Comparable to          | Status |
