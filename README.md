@@ -18,7 +18,6 @@ specs and tools the tree is ~109k lines.
 
 ## Repository screenshot
 
-![centrifuge GitHub repository](https://opengraph.githubassets.com/1/Guacantaloupe/centrifuge)
 
 [View centrifuge on GitHub](https://github.com/Guacantaloupe/centrifuge)
 
