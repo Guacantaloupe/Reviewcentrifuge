@@ -1323,3 +1323,8 @@ numbers as the current ones.
   proved merely because an exception guard exists; the current unproven
   count is expected to decrease as long-tail encodings receive shared
   providers and vectors.
+
+## Repository screenshot
+
+![Reviewcentrifuge private repository screenshot](docs/reviewcentrifuge-repo.png)
+
