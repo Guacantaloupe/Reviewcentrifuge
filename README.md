@@ -1,3 +1,5 @@
+![DecBench 250 non-AI decompiler ranking (Centrifuge result is provisional)](assets/decbench-250-non-ai-leaderboard.png)
+
 # Centrifuge — static binary analysis and decompilation toolkit (C++17)
 
 Centrifuge analyzes executable files and recovers readable, recompilable C++
