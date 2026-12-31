@@ -1,3 +1,4 @@
+![DecBench 250 full leaderboard (December 31, 2026)](assets/decbench-250-full-leaderboard.webp)
 ![DecBench 250 non-AI decompiler ranking (Centrifuge result is provisional)](assets/decbench-250-non-ai-leaderboard.png)
 
 # Centrifuge — static binary analysis and decompilation toolkit (C++17)
